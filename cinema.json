@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-29T02:01+00:00",
+ "atualizado": "2026-11-29T20:27+00:00",
  "cinemas": {
   "cadima": {
    "nome": "Cine Show · Cadima Shopping",
@@ -13,18 +13,6 @@
       "duracao": 103,
       "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16921_medio.jpg",
       "sessoes": [
-       {
-        "hora": "14:30",
-        "sala": "Sala 02",
-        "audio": "DUB",
-        "link": "https://checkout.ingresso.com/?sessionId=87773258&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=enfeiticadas-bem-vindos-a-hexe"
-       },
-       {
-        "hora": "16:40",
-        "sala": "Sala 02",
-        "audio": "DUB",
-        "link": "https://checkout.ingresso.com/?sessionId=87773390&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=enfeiticadas-bem-vindos-a-hexe"
-       },
        {
         "hora": "18:50",
         "sala": "Sala 02",
@@ -40,12 +28,6 @@
       "duracao": 105,
       "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16872_medio.jpg",
       "sessoes": [
-       {
-        "hora": "16:50",
-        "sala": "Sala 03",
-        "audio": "DUB",
-        "link": "https://checkout.ingresso.com/?sessionId=87773485&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=entrando-numa-grande-fria"
-       },
        {
         "hora": "19:00",
         "sala": "Sala 03",
@@ -77,12 +59,6 @@
       "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16097_medio.jpg",
       "sessoes": [
        {
-        "hora": "14:30",
-        "sala": "Sala 01",
-        "audio": "DUB",
-        "link": "https://checkout.ingresso.com/?sessionId=87773201&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=jogos-vorazes-amanhecer-na-colheita"
-       },
-       {
         "hora": "17:30",
         "sala": "Sala 01",
         "audio": "DUB",
@@ -103,12 +79,6 @@
       "duracao": 103,
       "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16672_medio.jpg",
       "sessoes": [
-       {
-        "hora": "14:30",
-        "sala": "Sala 03",
-        "audio": "NAC",
-        "link": "https://checkout.ingresso.com/?sessionId=87773347&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=os-farofeiros-3"
-       },
        {
         "hora": "21:05",
         "sala": "Sala 03",
@@ -792,39 +762,12 @@
    "dias": {
     "2026-11-29": [
      {
-      "titulo": "Camisas Negras",
-      "classificacao": "12",
-      "genero": "Documentário",
-      "duracao": 96,
-      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/17769_medio.jpg",
-      "sessoes": [
-       {
-        "hora": "16:30",
-        "sala": "Sala 03",
-        "audio": "NAC",
-        "link": "https://checkout.ingresso.com/?sessionId=87811135&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=camisas-negras"
-       }
-      ]
-     },
-     {
       "titulo": "Enfeitiçadas: Bem-vindos a Hexe",
       "classificacao": "10",
       "genero": "Animação",
       "duracao": 103,
       "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16921_medio.jpg",
       "sessoes": [
-       {
-        "hora": "14:10",
-        "sala": "Sala 01",
-        "audio": "DUB",
-        "link": "https://checkout.ingresso.com/?sessionId=87777467&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=enfeiticadas-bem-vindos-a-hexe"
-       },
-       {
-        "hora": "16:25",
-        "sala": "Sala 01",
-        "audio": "DUB",
-        "link": "https://checkout.ingresso.com/?sessionId=87777591&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=enfeiticadas-bem-vindos-a-hexe"
-       },
        {
         "hora": "18:30",
         "sala": "Sala 01",
@@ -856,12 +799,6 @@
       "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16097_medio.jpg",
       "sessoes": [
        {
-        "hora": "17:00",
-        "sala": "Sala 02",
-        "audio": "DUB",
-        "link": "https://checkout.ingresso.com/?sessionId=87777600&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=jogos-vorazes-amanhecer-na-colheita"
-       },
-       {
         "hora": "20:00",
         "sala": "Sala 02",
         "audio": "LEG",
@@ -876,12 +813,6 @@
       "duracao": 103,
       "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16672_medio.jpg",
       "sessoes": [
-       {
-        "hora": "14:55",
-        "sala": "Sala 02",
-        "audio": "NAC",
-        "link": "https://checkout.ingresso.com/?sessionId=87777439&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=os-farofeiros-3"
-       },
        {
         "hora": "18:30",
         "sala": "Sala 03",

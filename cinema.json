@@ -1,11 +1,11 @@
 {
- "atualizado": "2026-12-02T02:13+00:00",
+ "atualizado": "2026-12-03T02:05+00:00",
  "cinemas": {
   "cadima": {
    "nome": "Cine Show · Cadima Shopping",
    "url": "https://cineshow.com.br/cadima-shopping/programacao",
    "dias": {
-    "2026-12-02": [
+    "2026-12-03": [
      {
       "titulo": "Enfeitiçadas: Bem-vindos a Hexe",
       "classificacao": "10",
@@ -14,22 +14,22 @@
       "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16921_medio.jpg",
       "sessoes": [
        {
-        "hora": "14:30",
+        "hora": "14:25",
         "sala": "Sala 02",
         "audio": "DUB",
-        "link": "https://checkout.ingresso.com/?sessionId=87773290&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=enfeiticadas-bem-vindos-a-hexe"
+        "link": "https://checkout.ingresso.com/?sessionId=87870310&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=enfeiticadas-bem-vindos-a-hexe"
        },
        {
-        "hora": "16:40",
+        "hora": "16:30",
         "sala": "Sala 02",
         "audio": "DUB",
-        "link": "https://checkout.ingresso.com/?sessionId=87773233&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=enfeiticadas-bem-vindos-a-hexe"
+        "link": "https://checkout.ingresso.com/?sessionId=87870176&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=enfeiticadas-bem-vindos-a-hexe"
        },
        {
-        "hora": "18:50",
+        "hora": "18:35",
         "sala": "Sala 02",
         "audio": "DUB",
-        "link": "https://checkout.ingresso.com/?sessionId=87773487&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=enfeiticadas-bem-vindos-a-hexe"
+        "link": "https://checkout.ingresso.com/?sessionId=87870320&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=enfeiticadas-bem-vindos-a-hexe"
        }
       ]
      },
@@ -41,31 +41,16 @@
       "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16872_medio.jpg",
       "sessoes": [
        {
-        "hora": "16:50",
+        "hora": "14:00",
         "sala": "Sala 03",
         "audio": "DUB",
-        "link": "https://checkout.ingresso.com/?sessionId=87773276&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=entrando-numa-grande-fria"
+        "link": "https://checkout.ingresso.com/?sessionId=87870185&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=entrando-numa-grande-fria"
        },
        {
-        "hora": "19:00",
+        "hora": "21:10",
         "sala": "Sala 03",
         "audio": "DUB",
-        "link": "https://checkout.ingresso.com/?sessionId=87773289&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=entrando-numa-grande-fria"
-       }
-      ]
-     },
-     {
-      "titulo": "Eu Sou o Rocky",
-      "classificacao": "12",
-      "genero": "Biografia",
-      "duracao": 128,
-      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/17326_medio.jpg",
-      "sessoes": [
-       {
-        "hora": "21:00",
-        "sala": "Sala 02",
-        "audio": "DUB",
-        "link": "https://checkout.ingresso.com/?sessionId=87773352&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=eu-sou-o-rocky"
+        "link": "https://checkout.ingresso.com/?sessionId=87870218&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=entrando-numa-grande-fria"
        }
       ]
      },
@@ -77,22 +62,58 @@
       "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16097_medio.jpg",
       "sessoes": [
        {
+        "hora": "18:10",
+        "sala": "Sala 03",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=87870179&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=jogos-vorazes-amanhecer-na-colheita"
+       },
+       {
+        "hora": "20:40",
+        "sala": "Sala 02",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=87870201&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=jogos-vorazes-amanhecer-na-colheita"
+       }
+      ]
+     },
+     {
+      "titulo": "Noite Ainda Mais Infeliz",
+      "classificacao": "16",
+      "genero": "Comédia, Ação",
+      "duracao": 101,
+      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16903_medio.jpg",
+      "sessoes": [
+       {
         "hora": "14:30",
         "sala": "Sala 01",
         "audio": "DUB",
-        "link": "https://checkout.ingresso.com/?sessionId=87773293&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=jogos-vorazes-amanhecer-na-colheita"
+        "link": "https://checkout.ingresso.com/?sessionId=87870204&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=noite-ainda-mais-infeliz"
        },
        {
-        "hora": "17:30",
+        "hora": "21:00",
         "sala": "Sala 01",
         "audio": "DUB",
-        "link": "https://checkout.ingresso.com/?sessionId=87773353&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=jogos-vorazes-amanhecer-na-colheita"
+        "link": "https://checkout.ingresso.com/?sessionId=87870317&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=noite-ainda-mais-infeliz"
+       }
+      ]
+     },
+     {
+      "titulo": "O Nascimento de Cristo: ZERO D.C.",
+      "classificacao": "12",
+      "genero": "Suspense, Drama",
+      "duracao": 105,
+      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/17239_medio.jpg",
+      "sessoes": [
+       {
+        "hora": "16:40",
+        "sala": "Sala 01",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=87870337&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=o-nascimento-de-cristo-zero-d-c"
        },
        {
-        "hora": "20:30",
+        "hora": "18:50",
         "sala": "Sala 01",
         "audio": "DUB",
-        "link": "https://checkout.ingresso.com/?sessionId=87773351&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=jogos-vorazes-amanhecer-na-colheita"
+        "link": "https://checkout.ingresso.com/?sessionId=87870192&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=o-nascimento-de-cristo-zero-d-c"
        }
       ]
      },
@@ -104,16 +125,766 @@
       "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16672_medio.jpg",
       "sessoes": [
        {
-        "hora": "14:30",
+        "hora": "16:05",
         "sala": "Sala 03",
         "audio": "NAC",
-        "link": "https://checkout.ingresso.com/?sessionId=87773214&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=os-farofeiros-3"
+        "link": "https://checkout.ingresso.com/?sessionId=87870144&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=os-farofeiros-3"
+       }
+      ]
+     }
+    ],
+    "2026-12-04": [
+     {
+      "titulo": "Enfeitiçadas: Bem-vindos a Hexe",
+      "classificacao": "10",
+      "genero": "Animação",
+      "duracao": 103,
+      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16921_medio.jpg",
+      "sessoes": [
+       {
+        "hora": "14:25",
+        "sala": "Sala 02",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=87870147&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=enfeiticadas-bem-vindos-a-hexe"
        },
        {
-        "hora": "21:05",
+        "hora": "16:30",
+        "sala": "Sala 02",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=87870141&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=enfeiticadas-bem-vindos-a-hexe"
+       },
+       {
+        "hora": "18:35",
+        "sala": "Sala 02",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=87870140&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=enfeiticadas-bem-vindos-a-hexe"
+       }
+      ]
+     },
+     {
+      "titulo": "Entrando Numa Grande Fria",
+      "classificacao": "12",
+      "genero": "Comédia",
+      "duracao": 105,
+      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16872_medio.jpg",
+      "sessoes": [
+       {
+        "hora": "14:00",
+        "sala": "Sala 03",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=87870343&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=entrando-numa-grande-fria"
+       },
+       {
+        "hora": "21:10",
+        "sala": "Sala 03",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=87870226&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=entrando-numa-grande-fria"
+       }
+      ]
+     },
+     {
+      "titulo": "Jogos Vorazes - Amanhecer na Colheita",
+      "classificacao": "16",
+      "genero": "Aventura",
+      "duracao": 158,
+      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16097_medio.jpg",
+      "sessoes": [
+       {
+        "hora": "18:10",
+        "sala": "Sala 03",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=87870181&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=jogos-vorazes-amanhecer-na-colheita"
+       },
+       {
+        "hora": "20:40",
+        "sala": "Sala 02",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=87870318&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=jogos-vorazes-amanhecer-na-colheita"
+       }
+      ]
+     },
+     {
+      "titulo": "Noite Ainda Mais Infeliz",
+      "classificacao": "16",
+      "genero": "Comédia, Ação",
+      "duracao": 101,
+      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16903_medio.jpg",
+      "sessoes": [
+       {
+        "hora": "14:30",
+        "sala": "Sala 01",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=87870309&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=noite-ainda-mais-infeliz"
+       },
+       {
+        "hora": "21:00",
+        "sala": "Sala 01",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=87870223&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=noite-ainda-mais-infeliz"
+       }
+      ]
+     },
+     {
+      "titulo": "O Nascimento de Cristo: ZERO D.C.",
+      "classificacao": "12",
+      "genero": "Suspense, Drama",
+      "duracao": 105,
+      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/17239_medio.jpg",
+      "sessoes": [
+       {
+        "hora": "16:40",
+        "sala": "Sala 01",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=87870297&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=o-nascimento-de-cristo-zero-d-c"
+       },
+       {
+        "hora": "18:50",
+        "sala": "Sala 01",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=87870173&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=o-nascimento-de-cristo-zero-d-c"
+       }
+      ]
+     },
+     {
+      "titulo": "Os Farofeiros 3",
+      "classificacao": "12",
+      "genero": "Comédia",
+      "duracao": 103,
+      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16672_medio.jpg",
+      "sessoes": [
+       {
+        "hora": "16:05",
         "sala": "Sala 03",
         "audio": "NAC",
-        "link": "https://checkout.ingresso.com/?sessionId=87773354&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=os-farofeiros-3"
+        "link": "https://checkout.ingresso.com/?sessionId=87870156&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=os-farofeiros-3"
+       }
+      ]
+     }
+    ],
+    "2026-12-05": [
+     {
+      "titulo": "Enfeitiçadas: Bem-vindos a Hexe",
+      "classificacao": "10",
+      "genero": "Animação",
+      "duracao": 103,
+      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16921_medio.jpg",
+      "sessoes": [
+       {
+        "hora": "14:25",
+        "sala": "Sala 02",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=87870183&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=enfeiticadas-bem-vindos-a-hexe"
+       },
+       {
+        "hora": "16:30",
+        "sala": "Sala 02",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=87870303&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=enfeiticadas-bem-vindos-a-hexe"
+       },
+       {
+        "hora": "18:35",
+        "sala": "Sala 02",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=87870314&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=enfeiticadas-bem-vindos-a-hexe"
+       }
+      ]
+     },
+     {
+      "titulo": "Entrando Numa Grande Fria",
+      "classificacao": "12",
+      "genero": "Comédia",
+      "duracao": 105,
+      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16872_medio.jpg",
+      "sessoes": [
+       {
+        "hora": "14:00",
+        "sala": "Sala 03",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=87870195&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=entrando-numa-grande-fria"
+       },
+       {
+        "hora": "21:10",
+        "sala": "Sala 03",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=87870153&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=entrando-numa-grande-fria"
+       }
+      ]
+     },
+     {
+      "titulo": "Jogos Vorazes - Amanhecer na Colheita",
+      "classificacao": "16",
+      "genero": "Aventura",
+      "duracao": 158,
+      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16097_medio.jpg",
+      "sessoes": [
+       {
+        "hora": "18:10",
+        "sala": "Sala 03",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=87870159&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=jogos-vorazes-amanhecer-na-colheita"
+       },
+       {
+        "hora": "20:40",
+        "sala": "Sala 02",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=87870205&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=jogos-vorazes-amanhecer-na-colheita"
+       }
+      ]
+     },
+     {
+      "titulo": "Noite Ainda Mais Infeliz",
+      "classificacao": "16",
+      "genero": "Comédia, Ação",
+      "duracao": 101,
+      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16903_medio.jpg",
+      "sessoes": [
+       {
+        "hora": "14:30",
+        "sala": "Sala 01",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=87870214&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=noite-ainda-mais-infeliz"
+       },
+       {
+        "hora": "21:00",
+        "sala": "Sala 01",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=87870355&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=noite-ainda-mais-infeliz"
+       }
+      ]
+     },
+     {
+      "titulo": "O Nascimento de Cristo: ZERO D.C.",
+      "classificacao": "12",
+      "genero": "Suspense, Drama",
+      "duracao": 105,
+      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/17239_medio.jpg",
+      "sessoes": [
+       {
+        "hora": "16:40",
+        "sala": "Sala 01",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=87870146&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=o-nascimento-de-cristo-zero-d-c"
+       },
+       {
+        "hora": "18:50",
+        "sala": "Sala 01",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=87870293&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=o-nascimento-de-cristo-zero-d-c"
+       }
+      ]
+     },
+     {
+      "titulo": "Os Farofeiros 3",
+      "classificacao": "12",
+      "genero": "Comédia",
+      "duracao": 103,
+      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16672_medio.jpg",
+      "sessoes": [
+       {
+        "hora": "16:05",
+        "sala": "Sala 03",
+        "audio": "NAC",
+        "link": "https://checkout.ingresso.com/?sessionId=87870361&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=os-farofeiros-3"
+       }
+      ]
+     }
+    ],
+    "2026-12-06": [
+     {
+      "titulo": "Enfeitiçadas: Bem-vindos a Hexe",
+      "classificacao": "10",
+      "genero": "Animação",
+      "duracao": 103,
+      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16921_medio.jpg",
+      "sessoes": [
+       {
+        "hora": "14:25",
+        "sala": "Sala 02",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=87870316&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=enfeiticadas-bem-vindos-a-hexe"
+       },
+       {
+        "hora": "16:30",
+        "sala": "Sala 02",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=87870182&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=enfeiticadas-bem-vindos-a-hexe"
+       },
+       {
+        "hora": "18:35",
+        "sala": "Sala 02",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=87870362&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=enfeiticadas-bem-vindos-a-hexe"
+       }
+      ]
+     },
+     {
+      "titulo": "Entrando Numa Grande Fria",
+      "classificacao": "12",
+      "genero": "Comédia",
+      "duracao": 105,
+      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16872_medio.jpg",
+      "sessoes": [
+       {
+        "hora": "14:00",
+        "sala": "Sala 03",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=87870308&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=entrando-numa-grande-fria"
+       },
+       {
+        "hora": "21:10",
+        "sala": "Sala 03",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=87870313&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=entrando-numa-grande-fria"
+       }
+      ]
+     },
+     {
+      "titulo": "Jogos Vorazes - Amanhecer na Colheita",
+      "classificacao": "16",
+      "genero": "Aventura",
+      "duracao": 158,
+      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16097_medio.jpg",
+      "sessoes": [
+       {
+        "hora": "18:10",
+        "sala": "Sala 03",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=87870364&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=jogos-vorazes-amanhecer-na-colheita"
+       },
+       {
+        "hora": "20:40",
+        "sala": "Sala 02",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=87870319&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=jogos-vorazes-amanhecer-na-colheita"
+       }
+      ]
+     },
+     {
+      "titulo": "Noite Ainda Mais Infeliz",
+      "classificacao": "16",
+      "genero": "Comédia, Ação",
+      "duracao": 101,
+      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16903_medio.jpg",
+      "sessoes": [
+       {
+        "hora": "14:30",
+        "sala": "Sala 01",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=87870363&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=noite-ainda-mais-infeliz"
+       },
+       {
+        "hora": "21:00",
+        "sala": "Sala 01",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=87870311&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=noite-ainda-mais-infeliz"
+       }
+      ]
+     },
+     {
+      "titulo": "O Nascimento de Cristo: ZERO D.C.",
+      "classificacao": "12",
+      "genero": "Suspense, Drama",
+      "duracao": 105,
+      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/17239_medio.jpg",
+      "sessoes": [
+       {
+        "hora": "16:40",
+        "sala": "Sala 01",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=87870178&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=o-nascimento-de-cristo-zero-d-c"
+       },
+       {
+        "hora": "18:50",
+        "sala": "Sala 01",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=87870290&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=o-nascimento-de-cristo-zero-d-c"
+       }
+      ]
+     },
+     {
+      "titulo": "Os Farofeiros 3",
+      "classificacao": "12",
+      "genero": "Comédia",
+      "duracao": 103,
+      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16672_medio.jpg",
+      "sessoes": [
+       {
+        "hora": "16:05",
+        "sala": "Sala 03",
+        "audio": "NAC",
+        "link": "https://checkout.ingresso.com/?sessionId=87870315&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=os-farofeiros-3"
+       }
+      ]
+     }
+    ],
+    "2026-12-07": [
+     {
+      "titulo": "Enfeitiçadas: Bem-vindos a Hexe",
+      "classificacao": "10",
+      "genero": "Animação",
+      "duracao": 103,
+      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16921_medio.jpg",
+      "sessoes": [
+       {
+        "hora": "14:25",
+        "sala": "Sala 02",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=87870321&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=enfeiticadas-bem-vindos-a-hexe"
+       },
+       {
+        "hora": "16:30",
+        "sala": "Sala 02",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=87870346&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=enfeiticadas-bem-vindos-a-hexe"
+       },
+       {
+        "hora": "18:35",
+        "sala": "Sala 02",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=87870338&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=enfeiticadas-bem-vindos-a-hexe"
+       }
+      ]
+     },
+     {
+      "titulo": "Entrando Numa Grande Fria",
+      "classificacao": "12",
+      "genero": "Comédia",
+      "duracao": 105,
+      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16872_medio.jpg",
+      "sessoes": [
+       {
+        "hora": "14:00",
+        "sala": "Sala 03",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=87870358&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=entrando-numa-grande-fria"
+       },
+       {
+        "hora": "21:10",
+        "sala": "Sala 03",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=87870299&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=entrando-numa-grande-fria"
+       }
+      ]
+     },
+     {
+      "titulo": "Jogos Vorazes - Amanhecer na Colheita",
+      "classificacao": "16",
+      "genero": "Aventura",
+      "duracao": 158,
+      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16097_medio.jpg",
+      "sessoes": [
+       {
+        "hora": "18:10",
+        "sala": "Sala 03",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=87870322&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=jogos-vorazes-amanhecer-na-colheita"
+       },
+       {
+        "hora": "20:40",
+        "sala": "Sala 02",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=87870158&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=jogos-vorazes-amanhecer-na-colheita"
+       }
+      ]
+     },
+     {
+      "titulo": "Noite Ainda Mais Infeliz",
+      "classificacao": "16",
+      "genero": "Comédia, Ação",
+      "duracao": 101,
+      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16903_medio.jpg",
+      "sessoes": [
+       {
+        "hora": "14:30",
+        "sala": "Sala 01",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=87870356&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=noite-ainda-mais-infeliz"
+       },
+       {
+        "hora": "21:00",
+        "sala": "Sala 01",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=87870324&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=noite-ainda-mais-infeliz"
+       }
+      ]
+     },
+     {
+      "titulo": "O Nascimento de Cristo: ZERO D.C.",
+      "classificacao": "12",
+      "genero": "Suspense, Drama",
+      "duracao": 105,
+      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/17239_medio.jpg",
+      "sessoes": [
+       {
+        "hora": "16:40",
+        "sala": "Sala 01",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=87870300&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=o-nascimento-de-cristo-zero-d-c"
+       },
+       {
+        "hora": "18:50",
+        "sala": "Sala 01",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=87870302&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=o-nascimento-de-cristo-zero-d-c"
+       }
+      ]
+     },
+     {
+      "titulo": "Os Farofeiros 3",
+      "classificacao": "12",
+      "genero": "Comédia",
+      "duracao": 103,
+      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16672_medio.jpg",
+      "sessoes": [
+       {
+        "hora": "16:05",
+        "sala": "Sala 03",
+        "audio": "NAC",
+        "link": "https://checkout.ingresso.com/?sessionId=87870341&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=os-farofeiros-3"
+       }
+      ]
+     }
+    ],
+    "2026-12-08": [
+     {
+      "titulo": "Enfeitiçadas: Bem-vindos a Hexe",
+      "classificacao": "10",
+      "genero": "Animação",
+      "duracao": 103,
+      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16921_medio.jpg",
+      "sessoes": [
+       {
+        "hora": "14:25",
+        "sala": "Sala 02",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=87870342&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=enfeiticadas-bem-vindos-a-hexe"
+       },
+       {
+        "hora": "16:30",
+        "sala": "Sala 02",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=87870133&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=enfeiticadas-bem-vindos-a-hexe"
+       },
+       {
+        "hora": "18:35",
+        "sala": "Sala 02",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=87870186&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=enfeiticadas-bem-vindos-a-hexe"
+       }
+      ]
+     },
+     {
+      "titulo": "Entrando Numa Grande Fria",
+      "classificacao": "12",
+      "genero": "Comédia",
+      "duracao": 105,
+      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16872_medio.jpg",
+      "sessoes": [
+       {
+        "hora": "14:00",
+        "sala": "Sala 03",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=87870301&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=entrando-numa-grande-fria"
+       },
+       {
+        "hora": "21:10",
+        "sala": "Sala 03",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=87870220&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=entrando-numa-grande-fria"
+       }
+      ]
+     },
+     {
+      "titulo": "Jogos Vorazes - Amanhecer na Colheita",
+      "classificacao": "16",
+      "genero": "Aventura",
+      "duracao": 158,
+      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16097_medio.jpg",
+      "sessoes": [
+       {
+        "hora": "18:10",
+        "sala": "Sala 03",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=87870160&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=jogos-vorazes-amanhecer-na-colheita"
+       },
+       {
+        "hora": "20:40",
+        "sala": "Sala 02",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=87870161&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=jogos-vorazes-amanhecer-na-colheita"
+       }
+      ]
+     },
+     {
+      "titulo": "Noite Ainda Mais Infeliz",
+      "classificacao": "16",
+      "genero": "Comédia, Ação",
+      "duracao": 101,
+      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16903_medio.jpg",
+      "sessoes": [
+       {
+        "hora": "14:30",
+        "sala": "Sala 01",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=87870157&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=noite-ainda-mais-infeliz"
+       },
+       {
+        "hora": "21:00",
+        "sala": "Sala 01",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=87870339&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=noite-ainda-mais-infeliz"
+       }
+      ]
+     },
+     {
+      "titulo": "O Nascimento de Cristo: ZERO D.C.",
+      "classificacao": "12",
+      "genero": "Suspense, Drama",
+      "duracao": 105,
+      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/17239_medio.jpg",
+      "sessoes": [
+       {
+        "hora": "16:40",
+        "sala": "Sala 01",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=87870328&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=o-nascimento-de-cristo-zero-d-c"
+       },
+       {
+        "hora": "18:50",
+        "sala": "Sala 01",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=87870325&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=o-nascimento-de-cristo-zero-d-c"
+       }
+      ]
+     },
+     {
+      "titulo": "Os Farofeiros 3",
+      "classificacao": "12",
+      "genero": "Comédia",
+      "duracao": 103,
+      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16672_medio.jpg",
+      "sessoes": [
+       {
+        "hora": "16:05",
+        "sala": "Sala 03",
+        "audio": "NAC",
+        "link": "https://checkout.ingresso.com/?sessionId=87870162&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=os-farofeiros-3"
+       }
+      ]
+     }
+    ],
+    "2026-12-09": [
+     {
+      "titulo": "Enfeitiçadas: Bem-vindos a Hexe",
+      "classificacao": "10",
+      "genero": "Animação",
+      "duracao": 103,
+      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16921_medio.jpg",
+      "sessoes": [
+       {
+        "hora": "14:25",
+        "sala": "Sala 02",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=87870357&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=enfeiticadas-bem-vindos-a-hexe"
+       },
+       {
+        "hora": "16:30",
+        "sala": "Sala 02",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=87870327&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=enfeiticadas-bem-vindos-a-hexe"
+       },
+       {
+        "hora": "18:35",
+        "sala": "Sala 02",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=87870145&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=enfeiticadas-bem-vindos-a-hexe"
+       }
+      ]
+     },
+     {
+      "titulo": "Entrando Numa Grande Fria",
+      "classificacao": "12",
+      "genero": "Comédia",
+      "duracao": 105,
+      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16872_medio.jpg",
+      "sessoes": [
+       {
+        "hora": "14:00",
+        "sala": "Sala 03",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=87870229&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=entrando-numa-grande-fria"
+       },
+       {
+        "hora": "21:10",
+        "sala": "Sala 03",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=87870190&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=entrando-numa-grande-fria"
+       }
+      ]
+     },
+     {
+      "titulo": "Jogos Vorazes - Amanhecer na Colheita",
+      "classificacao": "16",
+      "genero": "Aventura",
+      "duracao": 158,
+      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16097_medio.jpg",
+      "sessoes": [
+       {
+        "hora": "18:10",
+        "sala": "Sala 03",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=87870238&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=jogos-vorazes-amanhecer-na-colheita"
+       },
+       {
+        "hora": "20:40",
+        "sala": "Sala 02",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=87870155&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=jogos-vorazes-amanhecer-na-colheita"
+       }
+      ]
+     },
+     {
+      "titulo": "Noite Ainda Mais Infeliz",
+      "classificacao": "16",
+      "genero": "Comédia, Ação",
+      "duracao": 101,
+      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16903_medio.jpg",
+      "sessoes": [
+       {
+        "hora": "21:00",
+        "sala": "Sala 01",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=87870292&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=noite-ainda-mais-infeliz"
+       }
+      ]
+     },
+     {
+      "titulo": "O Nascimento de Cristo: ZERO D.C.",
+      "classificacao": "12",
+      "genero": "Suspense, Drama",
+      "duracao": 105,
+      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/17239_medio.jpg",
+      "sessoes": [
+       {
+        "hora": "18:50",
+        "sala": "Sala 01",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=87870295&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=o-nascimento-de-cristo-zero-d-c"
+       }
+      ]
+     },
+     {
+      "titulo": "Os Farofeiros 3",
+      "classificacao": "12",
+      "genero": "Comédia",
+      "duracao": 103,
+      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16672_medio.jpg",
+      "sessoes": [
+       {
+        "hora": "16:05",
+        "sala": "Sala 03",
+        "audio": "NAC",
+        "link": "https://checkout.ingresso.com/?sessionId=87870288&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=os-farofeiros-3"
        }
       ]
      }
@@ -451,122 +1222,6 @@
    "nome": "Cine Show · Friburgo Shopping",
    "url": "https://cineshow.com.br/friburgo-shopping/programacao",
    "dias": {
-    "2026-12-02": [
-     {
-      "titulo": "Camisas Negras",
-      "classificacao": "12",
-      "genero": "Documentário",
-      "duracao": 96,
-      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/17769_medio.jpg",
-      "sessoes": [
-       {
-        "hora": "16:30",
-        "sala": "Sala 03",
-        "audio": "NAC",
-        "link": "https://checkout.ingresso.com/?sessionId=87811134&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=camisas-negras"
-       }
-      ]
-     },
-     {
-      "titulo": "Enfeitiçadas: Bem-vindos a Hexe",
-      "classificacao": "10",
-      "genero": "Animação",
-      "duracao": 103,
-      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16921_medio.jpg",
-      "sessoes": [
-       {
-        "hora": "14:10",
-        "sala": "Sala 01",
-        "audio": "DUB",
-        "link": "https://checkout.ingresso.com/?sessionId=87777445&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=enfeiticadas-bem-vindos-a-hexe"
-       },
-       {
-        "hora": "16:25",
-        "sala": "Sala 01",
-        "audio": "DUB",
-        "link": "https://checkout.ingresso.com/?sessionId=87777451&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=enfeiticadas-bem-vindos-a-hexe"
-       },
-       {
-        "hora": "18:30",
-        "sala": "Sala 01",
-        "audio": "DUB",
-        "link": "https://checkout.ingresso.com/?sessionId=87777459&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=enfeiticadas-bem-vindos-a-hexe"
-       }
-      ]
-     },
-     {
-      "titulo": "Eu Sou o Rocky",
-      "classificacao": "12",
-      "genero": "Biografia",
-      "duracao": 128,
-      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/17326_medio.jpg",
-      "sessoes": [
-       {
-        "hora": "20:40",
-        "sala": "Sala 03",
-        "audio": "DUB",
-        "link": "https://checkout.ingresso.com/?sessionId=87811151&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=eu-sou-o-rocky"
-       }
-      ]
-     },
-     {
-      "titulo": "Jogos Vorazes - Amanhecer na Colheita",
-      "classificacao": "16",
-      "genero": "Aventura",
-      "duracao": 158,
-      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16097_medio.jpg",
-      "sessoes": [
-       {
-        "hora": "17:00",
-        "sala": "Sala 02",
-        "audio": "DUB",
-        "link": "https://checkout.ingresso.com/?sessionId=87777479&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=jogos-vorazes-amanhecer-na-colheita"
-       },
-       {
-        "hora": "20:00",
-        "sala": "Sala 02",
-        "audio": "LEG",
-        "link": "https://checkout.ingresso.com/?sessionId=87777485&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=jogos-vorazes-amanhecer-na-colheita"
-       }
-      ]
-     },
-     {
-      "titulo": "Os Farofeiros 3",
-      "classificacao": "12",
-      "genero": "Comédia",
-      "duracao": 103,
-      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16672_medio.jpg",
-      "sessoes": [
-       {
-        "hora": "14:55",
-        "sala": "Sala 02",
-        "audio": "NAC",
-        "link": "https://checkout.ingresso.com/?sessionId=87777456&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=os-farofeiros-3"
-       },
-       {
-        "hora": "18:30",
-        "sala": "Sala 03",
-        "audio": "NAC",
-        "link": "https://checkout.ingresso.com/?sessionId=87811112&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=os-farofeiros-3"
-       }
-      ]
-     },
-     {
-      "titulo": "Pecadora",
-      "classificacao": "18",
-      "genero": "Romance",
-      "duracao": 113,
-      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/17097_medio.jpg",
-      "sessoes": [
-       {
-        "hora": "20:40",
-        "sala": "Sala 01",
-        "audio": "NAC",
-        "link": "https://checkout.ingresso.com/?sessionId=87777592&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=pecadora"
-       }
-      ]
-     }
-    ],
     "2026-12-03": [
      {
       "titulo": "Enfeitiçadas: Bem-vindos a Hexe",
@@ -642,7 +1297,7 @@
      },
      {
       "titulo": "Psicopata Vitoriana",
-      "classificacao": "",
+      "classificacao": "18",
       "genero": "Thriller, Terror",
       "duracao": 90,
       "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/17471_medio.jpg",
@@ -658,27 +1313,6 @@
         "sala": "Sala 01",
         "audio": "DUB",
         "link": "https://checkout.ingresso.com/?sessionId=87857275&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=psicopata-vitoriana"
-       }
-      ]
-     },
-     {
-      "titulo": "Verão da Lata",
-      "classificacao": "18",
-      "genero": "Policial",
-      "duracao": 85,
-      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/17270_medio.jpg",
-      "sessoes": [
-       {
-        "hora": "15:40",
-        "sala": "Sala 01",
-        "audio": "NAC",
-        "link": "https://checkout.ingresso.com/?sessionId=87857384&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=verao-da-lata"
-       },
-       {
-        "hora": "19:25",
-        "sala": "Sala 01",
-        "audio": "NAC",
-        "link": "https://checkout.ingresso.com/?sessionId=87857339&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=verao-da-lata"
        }
       ]
      }
@@ -758,7 +1392,7 @@
      },
      {
       "titulo": "Psicopata Vitoriana",
-      "classificacao": "",
+      "classificacao": "18",
       "genero": "Thriller, Terror",
       "duracao": 90,
       "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/17471_medio.jpg",
@@ -774,27 +1408,6 @@
         "sala": "Sala 01",
         "audio": "DUB",
         "link": "https://checkout.ingresso.com/?sessionId=87857143&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=psicopata-vitoriana"
-       }
-      ]
-     },
-     {
-      "titulo": "Verão da Lata",
-      "classificacao": "18",
-      "genero": "Policial",
-      "duracao": 85,
-      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/17270_medio.jpg",
-      "sessoes": [
-       {
-        "hora": "15:40",
-        "sala": "Sala 01",
-        "audio": "NAC",
-        "link": "https://checkout.ingresso.com/?sessionId=87857373&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=verao-da-lata"
-       },
-       {
-        "hora": "19:25",
-        "sala": "Sala 01",
-        "audio": "NAC",
-        "link": "https://checkout.ingresso.com/?sessionId=87857159&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=verao-da-lata"
        }
       ]
      }
@@ -880,7 +1493,7 @@
      },
      {
       "titulo": "Psicopata Vitoriana",
-      "classificacao": "",
+      "classificacao": "18",
       "genero": "Thriller, Terror",
       "duracao": 90,
       "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/17471_medio.jpg",
@@ -896,27 +1509,6 @@
         "sala": "Sala 01",
         "audio": "DUB",
         "link": "https://checkout.ingresso.com/?sessionId=87857321&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=psicopata-vitoriana"
-       }
-      ]
-     },
-     {
-      "titulo": "Verão da Lata",
-      "classificacao": "18",
-      "genero": "Policial",
-      "duracao": 85,
-      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/17270_medio.jpg",
-      "sessoes": [
-       {
-        "hora": "15:40",
-        "sala": "Sala 01",
-        "audio": "NAC",
-        "link": "https://checkout.ingresso.com/?sessionId=87857371&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=verao-da-lata"
-       },
-       {
-        "hora": "19:25",
-        "sala": "Sala 01",
-        "audio": "NAC",
-        "link": "https://checkout.ingresso.com/?sessionId=87857387&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=verao-da-lata"
        }
       ]
      }
@@ -1002,7 +1594,7 @@
      },
      {
       "titulo": "Psicopata Vitoriana",
-      "classificacao": "",
+      "classificacao": "18",
       "genero": "Thriller, Terror",
       "duracao": 90,
       "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/17471_medio.jpg",
@@ -1018,27 +1610,6 @@
         "sala": "Sala 01",
         "audio": "DUB",
         "link": "https://checkout.ingresso.com/?sessionId=87857393&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=psicopata-vitoriana"
-       }
-      ]
-     },
-     {
-      "titulo": "Verão da Lata",
-      "classificacao": "18",
-      "genero": "Policial",
-      "duracao": 85,
-      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/17270_medio.jpg",
-      "sessoes": [
-       {
-        "hora": "15:40",
-        "sala": "Sala 01",
-        "audio": "NAC",
-        "link": "https://checkout.ingresso.com/?sessionId=87857221&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=verao-da-lata"
-       },
-       {
-        "hora": "19:25",
-        "sala": "Sala 01",
-        "audio": "NAC",
-        "link": "https://checkout.ingresso.com/?sessionId=87857212&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=verao-da-lata"
        }
       ]
      }
@@ -1124,7 +1695,7 @@
      },
      {
       "titulo": "Psicopata Vitoriana",
-      "classificacao": "",
+      "classificacao": "18",
       "genero": "Thriller, Terror",
       "duracao": 90,
       "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/17471_medio.jpg",
@@ -1140,27 +1711,6 @@
         "sala": "Sala 01",
         "audio": "DUB",
         "link": "https://checkout.ingresso.com/?sessionId=87857380&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=psicopata-vitoriana"
-       }
-      ]
-     },
-     {
-      "titulo": "Verão da Lata",
-      "classificacao": "18",
-      "genero": "Policial",
-      "duracao": 85,
-      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/17270_medio.jpg",
-      "sessoes": [
-       {
-        "hora": "15:40",
-        "sala": "Sala 01",
-        "audio": "NAC",
-        "link": "https://checkout.ingresso.com/?sessionId=87857224&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=verao-da-lata"
-       },
-       {
-        "hora": "19:25",
-        "sala": "Sala 01",
-        "audio": "NAC",
-        "link": "https://checkout.ingresso.com/?sessionId=87857378&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=verao-da-lata"
        }
       ]
      }
@@ -1246,7 +1796,7 @@
      },
      {
       "titulo": "Psicopata Vitoriana",
-      "classificacao": "",
+      "classificacao": "18",
       "genero": "Thriller, Terror",
       "duracao": 90,
       "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/17471_medio.jpg",
@@ -1262,27 +1812,6 @@
         "sala": "Sala 01",
         "audio": "DUB",
         "link": "https://checkout.ingresso.com/?sessionId=87857385&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=psicopata-vitoriana"
-       }
-      ]
-     },
-     {
-      "titulo": "Verão da Lata",
-      "classificacao": "18",
-      "genero": "Policial",
-      "duracao": 85,
-      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/17270_medio.jpg",
-      "sessoes": [
-       {
-        "hora": "15:40",
-        "sala": "Sala 01",
-        "audio": "NAC",
-        "link": "https://checkout.ingresso.com/?sessionId=87857414&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=verao-da-lata"
-       },
-       {
-        "hora": "19:25",
-        "sala": "Sala 01",
-        "audio": "NAC",
-        "link": "https://checkout.ingresso.com/?sessionId=87857200&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=verao-da-lata"
        }
       ]
      }
@@ -1362,7 +1891,7 @@
      },
      {
       "titulo": "Psicopata Vitoriana",
-      "classificacao": "",
+      "classificacao": "18",
       "genero": "Thriller, Terror",
       "duracao": 90,
       "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/17471_medio.jpg",
@@ -1378,27 +1907,6 @@
         "sala": "Sala 01",
         "audio": "DUB",
         "link": "https://checkout.ingresso.com/?sessionId=87857163&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=psicopata-vitoriana"
-       }
-      ]
-     },
-     {
-      "titulo": "Verão da Lata",
-      "classificacao": "18",
-      "genero": "Policial",
-      "duracao": 85,
-      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/17270_medio.jpg",
-      "sessoes": [
-       {
-        "hora": "15:40",
-        "sala": "Sala 01",
-        "audio": "NAC",
-        "link": "https://checkout.ingresso.com/?sessionId=87857297&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=verao-da-lata"
-       },
-       {
-        "hora": "19:25",
-        "sala": "Sala 01",
-        "audio": "NAC",
-        "link": "https://checkout.ingresso.com/?sessionId=87857328&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=verao-da-lata"
        }
       ]
      }

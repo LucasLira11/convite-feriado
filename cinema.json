@@ -1,60 +1,10 @@
 {
- "atualizado": "2026-12-16T19:25+00:00",
+ "atualizado": "2026-12-17T01:45+00:00",
  "cinemas": {
   "cadima": {
    "nome": "Cine Show · Cadima Shopping",
    "url": "https://cineshow.com.br/cadima-shopping/programacao",
    "dias": {
-    "2026-12-16": [
-     {
-      "titulo": "Duna - Parte Três",
-      "classificacao": "14",
-      "genero": "Ficção-científica, Aventura, Ação",
-      "duracao": 140,
-      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16894_medio.jpg",
-      "sessoes": [
-       {
-        "hora": "17:30",
-        "sala": "Sala 03",
-        "audio": "LEG",
-        "link": "https://checkout.ingresso.com/?sessionId=87915131&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=duna-parte-3"
-       },
-       {
-        "hora": "20:30",
-        "sala": "Sala 03",
-        "audio": "DUB",
-        "link": "https://checkout.ingresso.com/?sessionId=87888317&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=duna-parte-3"
-       }
-      ]
-     },
-     {
-      "titulo": "Vingadores: Doutor Destino",
-      "classificacao": "14",
-      "genero": "Aventura, Ação",
-      "duracao": 165,
-      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/15049_medio.jpg",
-      "sessoes": [
-       {
-        "hora": "16:40",
-        "sala": "Sala 01",
-        "audio": "DUB",
-        "link": "https://checkout.ingresso.com/?sessionId=87886538&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=vingadores-doutor-destino"
-       },
-       {
-        "hora": "17:00",
-        "sala": "Sala 02",
-        "audio": "DUB",
-        "link": "https://checkout.ingresso.com/?sessionId=87243438&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=vingadores-doutor-destino"
-       },
-       {
-        "hora": "20:00",
-        "sala": "Sala 01",
-        "audio": "LEG",
-        "link": "https://checkout.ingresso.com/?sessionId=87243651&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=vingadores-doutor-destino"
-       }
-      ]
-     }
-    ],
     "2026-12-17": [
      {
       "titulo": "Duna - Parte Três",
@@ -609,95 +559,6 @@
    "nome": "Cine Show · Friburgo Shopping",
    "url": "https://cineshow.com.br/friburgo-shopping/programacao",
    "dias": {
-    "2026-12-16": [
-     {
-      "titulo": "Duna - Parte Três",
-      "classificacao": "14",
-      "genero": "Ficção-científica, Aventura, Ação",
-      "duracao": 140,
-      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16894_medio.jpg",
-      "sessoes": [
-       {
-        "hora": "20:00",
-        "sala": "Sala 03",
-        "audio": "LEG",
-        "link": "https://checkout.ingresso.com/?sessionId=87935881&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=duna-parte-3"
-       }
-      ]
-     },
-     {
-      "titulo": "Jogos Vorazes - Amanhecer na Colheita",
-      "classificacao": "16",
-      "genero": "Aventura",
-      "duracao": 158,
-      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16097_medio.jpg",
-      "sessoes": [
-       {
-        "hora": "17:00",
-        "sala": "Sala 03",
-        "audio": "DUB",
-        "link": "https://checkout.ingresso.com/?sessionId=87935842&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=jogos-vorazes-amanhecer-na-colheita"
-       }
-      ]
-     },
-     {
-      "titulo": "Os Farofeiros 3",
-      "classificacao": "12",
-      "genero": "Comédia",
-      "duracao": 103,
-      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16672_medio.jpg",
-      "sessoes": [
-       {
-        "hora": "16:20",
-        "sala": "Sala 01",
-        "audio": "NAC",
-        "link": "https://checkout.ingresso.com/?sessionId=87935836&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=os-farofeiros-3"
-       },
-       {
-        "hora": "18:30",
-        "sala": "Sala 01",
-        "audio": "NAC",
-        "link": "https://checkout.ingresso.com/?sessionId=87935851&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=os-farofeiros-3"
-       }
-      ]
-     },
-     {
-      "titulo": "Verão da Lata",
-      "classificacao": "18",
-      "genero": "Policial",
-      "duracao": 85,
-      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/17270_medio.jpg",
-      "sessoes": [
-       {
-        "hora": "20:40",
-        "sala": "Sala 01",
-        "audio": "NAC",
-        "link": "https://checkout.ingresso.com/?sessionId=87935845&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=verao-da-lata"
-       }
-      ]
-     },
-     {
-      "titulo": "Vingadores: Doutor Destino",
-      "classificacao": "14",
-      "genero": "Aventura, Ação",
-      "duracao": 165,
-      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/15049_medio.jpg",
-      "sessoes": [
-       {
-        "hora": "16:50",
-        "sala": "Sala 02",
-        "audio": "DUB",
-        "link": "https://checkout.ingresso.com/?sessionId=87935876&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=vingadores-doutor-destino"
-       },
-       {
-        "hora": "20:00",
-        "sala": "Sala 02",
-        "audio": "DUB",
-        "link": "https://checkout.ingresso.com/?sessionId=87935880&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=vingadores-doutor-destino"
-       }
-      ]
-     }
-    ],
     "2026-12-17": [
      {
       "titulo": "Duna - Parte Três",

@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T17:54+00:00",
+ "atualizado": "2026-12-17T22:00+00:00",
  "cinemas": {
   "cadima": {
    "nome": "Cine Show · Cadima Shopping",
@@ -13,12 +13,6 @@
       "duracao": 140,
       "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16894_medio.jpg",
       "sessoes": [
-       {
-        "hora": "17:30",
-        "sala": "Sala 03",
-        "audio": "LEG",
-        "link": "https://checkout.ingresso.com/?sessionId=87888305&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=duna-parte-3"
-       },
        {
         "hora": "20:30",
         "sala": "Sala 03",
@@ -34,18 +28,6 @@
       "duracao": 165,
       "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/15049_medio.jpg",
       "sessoes": [
-       {
-        "hora": "16:40",
-        "sala": "Sala 01",
-        "audio": "DUB",
-        "link": "https://checkout.ingresso.com/?sessionId=87886535&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=vingadores-doutor-destino"
-       },
-       {
-        "hora": "17:00",
-        "sala": "Sala 02",
-        "audio": "DUB",
-        "link": "https://checkout.ingresso.com/?sessionId=87256244&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=vingadores-doutor-destino"
-       },
        {
         "hora": "20:00",
         "sala": "Sala 01",
@@ -538,12 +520,6 @@
       "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16894_medio.jpg",
       "sessoes": [
        {
-        "hora": "17:00",
-        "sala": "Sala 03",
-        "audio": "DUB",
-        "link": "https://checkout.ingresso.com/?sessionId=87969104&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=duna-parte-3"
-       },
-       {
         "hora": "20:00",
         "sala": "Sala 03",
         "audio": "LEG",
@@ -558,18 +534,6 @@
       "duracao": 165,
       "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/15049_medio.jpg",
       "sessoes": [
-       {
-        "hora": "16:30",
-        "sala": "Sala 02",
-        "audio": "DUB",
-        "link": "https://checkout.ingresso.com/?sessionId=87969099&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=vingadores-doutor-destino"
-       },
-       {
-        "hora": "17:25",
-        "sala": "Sala 01",
-        "audio": "LEG",
-        "link": "https://checkout.ingresso.com/?sessionId=87969152&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=vingadores-doutor-destino"
-       },
        {
         "hora": "19:45",
         "sala": "Sala 02",

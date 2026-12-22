@@ -1,42 +1,10 @@
 {
- "atualizado": "2026-12-21T22:35+00:00",
+ "atualizado": "2026-12-22T06:38+00:00",
  "cinemas": {
   "cadima": {
    "nome": "Cine Show · Cadima Shopping",
    "url": "https://cineshow.com.br/cadima-shopping/programacao",
    "dias": {
-    "2026-12-21": [
-     {
-      "titulo": "Duna - Parte Três",
-      "classificacao": "14",
-      "genero": "Ficção-científica, Aventura, Ação",
-      "duracao": 140,
-      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16894_medio.jpg",
-      "sessoes": [
-       {
-        "hora": "20:30",
-        "sala": "Sala 03",
-        "audio": "DUB",
-        "link": "https://checkout.ingresso.com/?sessionId=87888380&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=duna-parte-3"
-       }
-      ]
-     },
-     {
-      "titulo": "Vingadores: Doutor Destino",
-      "classificacao": "14",
-      "genero": "Aventura, Ação",
-      "duracao": 165,
-      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/15049_medio.jpg",
-      "sessoes": [
-       {
-        "hora": "20:00",
-        "sala": "Sala 01",
-        "audio": "LEG",
-        "link": "https://checkout.ingresso.com/?sessionId=87256242&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=vingadores-doutor-destino"
-       }
-      ]
-     }
-    ],
     "2026-12-22": [
      {
       "titulo": "Duna - Parte Três",

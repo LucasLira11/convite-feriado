@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T01:24+00:00",
+ "atualizado": "2026-12-25T01:17+00:00",
  "cinemas": {
   "cadima": {
    "nome": "Cine Show · Cadima Shopping",
@@ -30,6 +30,27 @@
         "sala": "Sala 03",
         "audio": "DUB",
         "link": "https://checkout.ingresso.com/?sessionId=88008428&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=duna-parte-3"
+       }
+      ]
+     },
+     {
+      "titulo": "Enfeitiçadas: Bem-vindos a Hexe",
+      "classificacao": "10",
+      "genero": "Animação",
+      "duracao": 103,
+      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16921_medio.jpg",
+      "sessoes": [
+       {
+        "hora": "13:10",
+        "sala": "Sala 04",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88025214&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=enfeiticadas-bem-vindos-a-hexe"
+       },
+       {
+        "hora": "15:20",
+        "sala": "Sala 04",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88025215&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=enfeiticadas-bem-vindos-a-hexe"
        }
       ]
      },
@@ -71,6 +92,12 @@
         "link": "https://checkout.ingresso.com/?sessionId=88008510&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=vingadores-doutor-destino"
        },
        {
+        "hora": "17:30",
+        "sala": "Sala 04",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88025224&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=vingadores-doutor-destino"
+       },
+       {
         "hora": "20:00",
         "sala": "Sala 01",
         "audio": "LEG",
@@ -81,6 +108,12 @@
         "sala": "Sala 02",
         "audio": "DUB",
         "link": "https://checkout.ingresso.com/?sessionId=88008375&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=vingadores-doutor-destino"
+       },
+       {
+        "hora": "20:30",
+        "sala": "Sala 04",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88025228&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=vingadores-doutor-destino"
        }
       ]
      }
@@ -110,6 +143,27 @@
         "sala": "Sala 03",
         "audio": "DUB",
         "link": "https://checkout.ingresso.com/?sessionId=88008405&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=duna-parte-3"
+       }
+      ]
+     },
+     {
+      "titulo": "Enfeitiçadas: Bem-vindos a Hexe",
+      "classificacao": "10",
+      "genero": "Animação",
+      "duracao": 103,
+      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16921_medio.jpg",
+      "sessoes": [
+       {
+        "hora": "13:10",
+        "sala": "Sala 04",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88025222&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=enfeiticadas-bem-vindos-a-hexe"
+       },
+       {
+        "hora": "15:20",
+        "sala": "Sala 04",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88025225&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=enfeiticadas-bem-vindos-a-hexe"
        }
       ]
      },
@@ -145,6 +199,12 @@
         "link": "https://checkout.ingresso.com/?sessionId=88008429&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=vingadores-doutor-destino"
        },
        {
+        "hora": "17:30",
+        "sala": "Sala 04",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88025234&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=vingadores-doutor-destino"
+       },
+       {
         "hora": "20:00",
         "sala": "Sala 01",
         "audio": "LEG",
@@ -155,6 +215,12 @@
         "sala": "Sala 02",
         "audio": "DUB",
         "link": "https://checkout.ingresso.com/?sessionId=88008415&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=vingadores-doutor-destino"
+       },
+       {
+        "hora": "20:30",
+        "sala": "Sala 04",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88025220&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=vingadores-doutor-destino"
        }
       ]
      }
@@ -184,6 +250,27 @@
         "sala": "Sala 03",
         "audio": "DUB",
         "link": "https://checkout.ingresso.com/?sessionId=88008403&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=duna-parte-3"
+       }
+      ]
+     },
+     {
+      "titulo": "Enfeitiçadas: Bem-vindos a Hexe",
+      "classificacao": "10",
+      "genero": "Animação",
+      "duracao": 103,
+      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16921_medio.jpg",
+      "sessoes": [
+       {
+        "hora": "13:10",
+        "sala": "Sala 04",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88025235&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=enfeiticadas-bem-vindos-a-hexe"
+       },
+       {
+        "hora": "15:20",
+        "sala": "Sala 04",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88025218&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=enfeiticadas-bem-vindos-a-hexe"
        }
       ]
      },
@@ -219,6 +306,12 @@
         "link": "https://checkout.ingresso.com/?sessionId=88008433&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=vingadores-doutor-destino"
        },
        {
+        "hora": "17:30",
+        "sala": "Sala 04",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88025230&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=vingadores-doutor-destino"
+       },
+       {
         "hora": "20:00",
         "sala": "Sala 01",
         "audio": "LEG",
@@ -229,6 +322,12 @@
         "sala": "Sala 02",
         "audio": "DUB",
         "link": "https://checkout.ingresso.com/?sessionId=88008469&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=vingadores-doutor-destino"
+       },
+       {
+        "hora": "20:30",
+        "sala": "Sala 04",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88025223&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=vingadores-doutor-destino"
        }
       ]
      }
@@ -258,6 +357,27 @@
         "sala": "Sala 03",
         "audio": "DUB",
         "link": "https://checkout.ingresso.com/?sessionId=88008509&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=duna-parte-3"
+       }
+      ]
+     },
+     {
+      "titulo": "Enfeitiçadas: Bem-vindos a Hexe",
+      "classificacao": "10",
+      "genero": "Animação",
+      "duracao": 103,
+      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16921_medio.jpg",
+      "sessoes": [
+       {
+        "hora": "13:10",
+        "sala": "Sala 04",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88025236&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=enfeiticadas-bem-vindos-a-hexe"
+       },
+       {
+        "hora": "15:20",
+        "sala": "Sala 04",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88025226&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=enfeiticadas-bem-vindos-a-hexe"
        }
       ]
      },
@@ -293,6 +413,12 @@
         "link": "https://checkout.ingresso.com/?sessionId=88008376&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=vingadores-doutor-destino"
        },
        {
+        "hora": "17:30",
+        "sala": "Sala 04",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88025229&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=vingadores-doutor-destino"
+       },
+       {
         "hora": "20:00",
         "sala": "Sala 01",
         "audio": "LEG",
@@ -303,6 +429,12 @@
         "sala": "Sala 02",
         "audio": "DUB",
         "link": "https://checkout.ingresso.com/?sessionId=88008512&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=vingadores-doutor-destino"
+       },
+       {
+        "hora": "20:30",
+        "sala": "Sala 04",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88025232&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=vingadores-doutor-destino"
        }
       ]
      }
@@ -332,6 +464,27 @@
         "sala": "Sala 03",
         "audio": "DUB",
         "link": "https://checkout.ingresso.com/?sessionId=88008379&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=duna-parte-3"
+       }
+      ]
+     },
+     {
+      "titulo": "Enfeitiçadas: Bem-vindos a Hexe",
+      "classificacao": "10",
+      "genero": "Animação",
+      "duracao": 103,
+      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16921_medio.jpg",
+      "sessoes": [
+       {
+        "hora": "13:10",
+        "sala": "Sala 04",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88025233&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=enfeiticadas-bem-vindos-a-hexe"
+       },
+       {
+        "hora": "15:20",
+        "sala": "Sala 04",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88025237&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=enfeiticadas-bem-vindos-a-hexe"
        }
       ]
      },
@@ -367,6 +520,12 @@
         "link": "https://checkout.ingresso.com/?sessionId=88008447&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=vingadores-doutor-destino"
        },
        {
+        "hora": "17:30",
+        "sala": "Sala 04",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88025219&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=vingadores-doutor-destino"
+       },
+       {
         "hora": "20:00",
         "sala": "Sala 01",
         "audio": "LEG",
@@ -377,6 +536,12 @@
         "sala": "Sala 02",
         "audio": "DUB",
         "link": "https://checkout.ingresso.com/?sessionId=88008422&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=vingadores-doutor-destino"
+       },
+       {
+        "hora": "20:30",
+        "sala": "Sala 04",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88025221&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=vingadores-doutor-destino"
        }
       ]
      }

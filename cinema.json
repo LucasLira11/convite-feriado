@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-25T01:17+00:00",
+ "atualizado": "2026-12-26T17:38+00:00",
  "cinemas": {
   "cadima": {
    "nome": "Cine Show · Cadima Shopping",
@@ -41,12 +41,6 @@
       "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16921_medio.jpg",
       "sessoes": [
        {
-        "hora": "13:10",
-        "sala": "Sala 04",
-        "audio": "DUB",
-        "link": "https://checkout.ingresso.com/?sessionId=88025214&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=enfeiticadas-bem-vindos-a-hexe"
-       },
-       {
         "hora": "15:20",
         "sala": "Sala 04",
         "audio": "DUB",
@@ -61,24 +55,6 @@
       "duracao": 165,
       "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/15049_medio.jpg",
       "sessoes": [
-       {
-        "hora": "10:30",
-        "sala": "Sala 02",
-        "audio": "DUB",
-        "link": "https://checkout.ingresso.com/?sessionId=88008412&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=vingadores-doutor-destino"
-       },
-       {
-        "hora": "13:20",
-        "sala": "Sala 01",
-        "audio": "DUB",
-        "link": "https://checkout.ingresso.com/?sessionId=88008436&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=vingadores-doutor-destino"
-       },
-       {
-        "hora": "13:45",
-        "sala": "Sala 02",
-        "audio": "DUB",
-        "link": "https://checkout.ingresso.com/?sessionId=88008432&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=vingadores-doutor-destino"
-       },
        {
         "hora": "16:40",
         "sala": "Sala 01",
@@ -590,12 +566,6 @@
       "duracao": 165,
       "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/15049_medio.jpg",
       "sessoes": [
-       {
-        "hora": "10:30",
-        "sala": "Sala 01",
-        "audio": "DUB",
-        "link": "https://checkout.ingresso.com/?sessionId=88007764&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=vingadores-doutor-destino"
-       },
        {
         "hora": "14:30",
         "sala": "Sala 01",

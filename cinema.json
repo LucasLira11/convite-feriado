@@ -1,48 +1,10 @@
 {
- "atualizado": "2026-12-29T23:30+00:00",
+ "atualizado": "2026-12-30T06:11+00:00",
  "cinemas": {
   "cadima": {
    "nome": "Cine Show · Cadima Shopping",
    "url": "https://cineshow.com.br/cadima-shopping/programacao",
    "dias": {
-    "2026-12-29": [
-     {
-      "titulo": "Duna - Parte Três",
-      "classificacao": "14",
-      "genero": "Ficção-científica, Aventura, Ação",
-      "duracao": 140,
-      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16894_medio.jpg",
-      "sessoes": [
-       {
-        "hora": "20:30",
-        "sala": "Sala 03",
-        "audio": "DUB",
-        "link": "https://checkout.ingresso.com/?sessionId=88008509&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=duna-parte-3"
-       }
-      ]
-     },
-     {
-      "titulo": "Vingadores: Doutor Destino",
-      "classificacao": "14",
-      "genero": "Aventura, Ação",
-      "duracao": 165,
-      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/15049_medio.jpg",
-      "sessoes": [
-       {
-        "hora": "20:15",
-        "sala": "Sala 02",
-        "audio": "DUB",
-        "link": "https://checkout.ingresso.com/?sessionId=88008512&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=vingadores-doutor-destino"
-       },
-       {
-        "hora": "20:30",
-        "sala": "Sala 04",
-        "audio": "DUB",
-        "link": "https://checkout.ingresso.com/?sessionId=88025232&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=vingadores-doutor-destino"
-       }
-      ]
-     }
-    ],
     "2026-12-30": [
      {
       "titulo": "Duna - Parte Três",
@@ -149,14 +111,71 @@
        }
       ]
      }
-    ]
-   }
-  },
-  "friburgoShopping": {
-   "nome": "Cine Show · Friburgo Shopping",
-   "url": "https://cineshow.com.br/friburgo-shopping/programacao",
-   "dias": {
-    "2026-12-29": [
+    ],
+    "2027-01-02": [
+     {
+      "titulo": "Angry Birds 3: O Filme",
+      "classificacao": "6",
+      "genero": "Animação",
+      "duracao": 98,
+      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16501_medio.jpg",
+      "sessoes": [
+       {
+        "hora": "14:30",
+        "sala": "Sala 01",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88081257&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=angry-birds-3-o-filme"
+       },
+       {
+        "hora": "16:30",
+        "sala": "Sala 01",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88081212&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=angry-birds-3-o-filme"
+       },
+       {
+        "hora": "18:30",
+        "sala": "Sala 01",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88081220&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=angry-birds-3-o-filme"
+       }
+      ]
+     },
+     {
+      "titulo": "Duna - Parte Três",
+      "classificacao": "14",
+      "genero": "Ficção-científica, Aventura, Ação",
+      "duracao": 140,
+      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16894_medio.jpg",
+      "sessoes": [
+       {
+        "hora": "17:40",
+        "sala": "Sala 03",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88081158&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=duna-parte-3"
+       },
+       {
+        "hora": "20:30",
+        "sala": "Sala 01",
+        "audio": "LEG",
+        "link": "https://checkout.ingresso.com/?sessionId=88081176&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=duna-parte-3"
+       }
+      ]
+     },
+     {
+      "titulo": "Enfeitiçadas: Bem-vindos a Hexe",
+      "classificacao": "10",
+      "genero": "Animação",
+      "duracao": 103,
+      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16921_medio.jpg",
+      "sessoes": [
+       {
+        "hora": "14:45",
+        "sala": "Sala 04",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88081178&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=enfeiticadas-bem-vindos-a-hexe"
+       }
+      ]
+     },
      {
       "titulo": "Vingadores: Doutor Destino",
       "classificacao": "14",
@@ -165,14 +184,520 @@
       "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/15049_medio.jpg",
       "sessoes": [
        {
-        "hora": "20:30",
-        "sala": "Sala 01",
+        "hora": "14:00",
+        "sala": "Sala 02",
         "audio": "DUB",
-        "link": "https://checkout.ingresso.com/?sessionId=88010470&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=vingadores-doutor-destino"
+        "link": "https://checkout.ingresso.com/?sessionId=88081218&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=vingadores-doutor-destino"
+       },
+       {
+        "hora": "14:50",
+        "sala": "Sala 03",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88081186&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=vingadores-doutor-destino"
+       },
+       {
+        "hora": "16:50",
+        "sala": "Sala 04",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88081249&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=vingadores-doutor-destino"
+       },
+       {
+        "hora": "17:10",
+        "sala": "Sala 02",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88081177&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=vingadores-doutor-destino"
+       },
+       {
+        "hora": "20:00",
+        "sala": "Sala 04",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88081234&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=vingadores-doutor-destino"
+       },
+       {
+        "hora": "20:15",
+        "sala": "Sala 02",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88081252&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=vingadores-doutor-destino"
+       },
+       {
+        "hora": "20:40",
+        "sala": "Sala 03",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88081246&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=vingadores-doutor-destino"
        }
       ]
      }
     ],
+    "2027-01-03": [
+     {
+      "titulo": "Angry Birds 3: O Filme",
+      "classificacao": "6",
+      "genero": "Animação",
+      "duracao": 98,
+      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16501_medio.jpg",
+      "sessoes": [
+       {
+        "hora": "14:30",
+        "sala": "Sala 01",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88081255&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=angry-birds-3-o-filme"
+       },
+       {
+        "hora": "16:30",
+        "sala": "Sala 01",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88081162&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=angry-birds-3-o-filme"
+       },
+       {
+        "hora": "18:30",
+        "sala": "Sala 01",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88081159&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=angry-birds-3-o-filme"
+       }
+      ]
+     },
+     {
+      "titulo": "Duna - Parte Três",
+      "classificacao": "14",
+      "genero": "Ficção-científica, Aventura, Ação",
+      "duracao": 140,
+      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16894_medio.jpg",
+      "sessoes": [
+       {
+        "hora": "17:40",
+        "sala": "Sala 03",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88081221&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=duna-parte-3"
+       },
+       {
+        "hora": "20:30",
+        "sala": "Sala 01",
+        "audio": "LEG",
+        "link": "https://checkout.ingresso.com/?sessionId=88081227&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=duna-parte-3"
+       }
+      ]
+     },
+     {
+      "titulo": "Enfeitiçadas: Bem-vindos a Hexe",
+      "classificacao": "10",
+      "genero": "Animação",
+      "duracao": 103,
+      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16921_medio.jpg",
+      "sessoes": [
+       {
+        "hora": "14:45",
+        "sala": "Sala 04",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88081207&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=enfeiticadas-bem-vindos-a-hexe"
+       }
+      ]
+     },
+     {
+      "titulo": "Vingadores: Doutor Destino",
+      "classificacao": "14",
+      "genero": "Aventura, Ação",
+      "duracao": 165,
+      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/15049_medio.jpg",
+      "sessoes": [
+       {
+        "hora": "14:00",
+        "sala": "Sala 02",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88081210&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=vingadores-doutor-destino"
+       },
+       {
+        "hora": "14:50",
+        "sala": "Sala 03",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88081179&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=vingadores-doutor-destino"
+       },
+       {
+        "hora": "16:50",
+        "sala": "Sala 04",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88081213&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=vingadores-doutor-destino"
+       },
+       {
+        "hora": "17:10",
+        "sala": "Sala 02",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88081217&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=vingadores-doutor-destino"
+       },
+       {
+        "hora": "20:00",
+        "sala": "Sala 04",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88081238&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=vingadores-doutor-destino"
+       },
+       {
+        "hora": "20:15",
+        "sala": "Sala 02",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88081160&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=vingadores-doutor-destino"
+       },
+       {
+        "hora": "20:40",
+        "sala": "Sala 03",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88081236&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=vingadores-doutor-destino"
+       }
+      ]
+     }
+    ],
+    "2027-01-04": [
+     {
+      "titulo": "Angry Birds 3: O Filme",
+      "classificacao": "6",
+      "genero": "Animação",
+      "duracao": 98,
+      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16501_medio.jpg",
+      "sessoes": [
+       {
+        "hora": "14:30",
+        "sala": "Sala 01",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88081251&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=angry-birds-3-o-filme"
+       },
+       {
+        "hora": "16:30",
+        "sala": "Sala 01",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88081240&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=angry-birds-3-o-filme"
+       },
+       {
+        "hora": "18:30",
+        "sala": "Sala 01",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88081224&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=angry-birds-3-o-filme"
+       }
+      ]
+     },
+     {
+      "titulo": "Duna - Parte Três",
+      "classificacao": "14",
+      "genero": "Ficção-científica, Aventura, Ação",
+      "duracao": 140,
+      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16894_medio.jpg",
+      "sessoes": [
+       {
+        "hora": "17:40",
+        "sala": "Sala 03",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88081185&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=duna-parte-3"
+       },
+       {
+        "hora": "20:30",
+        "sala": "Sala 01",
+        "audio": "LEG",
+        "link": "https://checkout.ingresso.com/?sessionId=88081219&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=duna-parte-3"
+       }
+      ]
+     },
+     {
+      "titulo": "Enfeitiçadas: Bem-vindos a Hexe",
+      "classificacao": "10",
+      "genero": "Animação",
+      "duracao": 103,
+      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16921_medio.jpg",
+      "sessoes": [
+       {
+        "hora": "14:45",
+        "sala": "Sala 04",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88081191&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=enfeiticadas-bem-vindos-a-hexe"
+       }
+      ]
+     },
+     {
+      "titulo": "Vingadores: Doutor Destino",
+      "classificacao": "14",
+      "genero": "Aventura, Ação",
+      "duracao": 165,
+      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/15049_medio.jpg",
+      "sessoes": [
+       {
+        "hora": "14:00",
+        "sala": "Sala 02",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88081243&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=vingadores-doutor-destino"
+       },
+       {
+        "hora": "14:50",
+        "sala": "Sala 03",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88081225&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=vingadores-doutor-destino"
+       },
+       {
+        "hora": "16:50",
+        "sala": "Sala 04",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88081157&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=vingadores-doutor-destino"
+       },
+       {
+        "hora": "17:10",
+        "sala": "Sala 02",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88081175&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=vingadores-doutor-destino"
+       },
+       {
+        "hora": "20:00",
+        "sala": "Sala 04",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88081202&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=vingadores-doutor-destino"
+       },
+       {
+        "hora": "20:15",
+        "sala": "Sala 02",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88081161&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=vingadores-doutor-destino"
+       },
+       {
+        "hora": "20:40",
+        "sala": "Sala 03",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88081256&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=vingadores-doutor-destino"
+       }
+      ]
+     }
+    ],
+    "2027-01-05": [
+     {
+      "titulo": "Angry Birds 3: O Filme",
+      "classificacao": "6",
+      "genero": "Animação",
+      "duracao": 98,
+      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16501_medio.jpg",
+      "sessoes": [
+       {
+        "hora": "14:30",
+        "sala": "Sala 01",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88081254&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=angry-birds-3-o-filme"
+       },
+       {
+        "hora": "16:30",
+        "sala": "Sala 01",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88081184&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=angry-birds-3-o-filme"
+       },
+       {
+        "hora": "18:30",
+        "sala": "Sala 01",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88081200&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=angry-birds-3-o-filme"
+       }
+      ]
+     },
+     {
+      "titulo": "Duna - Parte Três",
+      "classificacao": "14",
+      "genero": "Ficção-científica, Aventura, Ação",
+      "duracao": 140,
+      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16894_medio.jpg",
+      "sessoes": [
+       {
+        "hora": "17:40",
+        "sala": "Sala 03",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88081183&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=duna-parte-3"
+       },
+       {
+        "hora": "20:30",
+        "sala": "Sala 01",
+        "audio": "LEG",
+        "link": "https://checkout.ingresso.com/?sessionId=88081195&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=duna-parte-3"
+       }
+      ]
+     },
+     {
+      "titulo": "Enfeitiçadas: Bem-vindos a Hexe",
+      "classificacao": "10",
+      "genero": "Animação",
+      "duracao": 103,
+      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16921_medio.jpg",
+      "sessoes": [
+       {
+        "hora": "14:45",
+        "sala": "Sala 04",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88081164&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=enfeiticadas-bem-vindos-a-hexe"
+       }
+      ]
+     },
+     {
+      "titulo": "Vingadores: Doutor Destino",
+      "classificacao": "14",
+      "genero": "Aventura, Ação",
+      "duracao": 165,
+      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/15049_medio.jpg",
+      "sessoes": [
+       {
+        "hora": "14:00",
+        "sala": "Sala 02",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88081241&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=vingadores-doutor-destino"
+       },
+       {
+        "hora": "14:50",
+        "sala": "Sala 03",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88081261&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=vingadores-doutor-destino"
+       },
+       {
+        "hora": "16:50",
+        "sala": "Sala 04",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88081245&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=vingadores-doutor-destino"
+       },
+       {
+        "hora": "17:10",
+        "sala": "Sala 02",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88081239&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=vingadores-doutor-destino"
+       },
+       {
+        "hora": "20:00",
+        "sala": "Sala 04",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88081211&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=vingadores-doutor-destino"
+       },
+       {
+        "hora": "20:15",
+        "sala": "Sala 02",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88081208&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=vingadores-doutor-destino"
+       },
+       {
+        "hora": "20:40",
+        "sala": "Sala 03",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88081253&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=vingadores-doutor-destino"
+       }
+      ]
+     }
+    ],
+    "2027-01-06": [
+     {
+      "titulo": "Angry Birds 3: O Filme",
+      "classificacao": "6",
+      "genero": "Animação",
+      "duracao": 98,
+      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16501_medio.jpg",
+      "sessoes": [
+       {
+        "hora": "14:30",
+        "sala": "Sala 01",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88081203&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=angry-birds-3-o-filme"
+       },
+       {
+        "hora": "16:30",
+        "sala": "Sala 01",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88081248&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=angry-birds-3-o-filme"
+       },
+       {
+        "hora": "18:30",
+        "sala": "Sala 01",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88081181&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=angry-birds-3-o-filme"
+       }
+      ]
+     },
+     {
+      "titulo": "Duna - Parte Três",
+      "classificacao": "14",
+      "genero": "Ficção-científica, Aventura, Ação",
+      "duracao": 140,
+      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16894_medio.jpg",
+      "sessoes": [
+       {
+        "hora": "17:40",
+        "sala": "Sala 03",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88081222&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=duna-parte-3"
+       },
+       {
+        "hora": "20:30",
+        "sala": "Sala 01",
+        "audio": "LEG",
+        "link": "https://checkout.ingresso.com/?sessionId=88081201&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=duna-parte-3"
+       }
+      ]
+     },
+     {
+      "titulo": "Enfeitiçadas: Bem-vindos a Hexe",
+      "classificacao": "10",
+      "genero": "Animação",
+      "duracao": 103,
+      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/16921_medio.jpg",
+      "sessoes": [
+       {
+        "hora": "14:45",
+        "sala": "Sala 04",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88081244&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=enfeiticadas-bem-vindos-a-hexe"
+       }
+      ]
+     },
+     {
+      "titulo": "Vingadores: Doutor Destino",
+      "classificacao": "14",
+      "genero": "Aventura, Ação",
+      "duracao": 165,
+      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/15049_medio.jpg",
+      "sessoes": [
+       {
+        "hora": "14:00",
+        "sala": "Sala 02",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88081215&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=vingadores-doutor-destino"
+       },
+       {
+        "hora": "14:50",
+        "sala": "Sala 03",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88081259&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=vingadores-doutor-destino"
+       },
+       {
+        "hora": "16:50",
+        "sala": "Sala 04",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88081250&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=vingadores-doutor-destino"
+       },
+       {
+        "hora": "17:10",
+        "sala": "Sala 02",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88081214&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=vingadores-doutor-destino"
+       },
+       {
+        "hora": "20:00",
+        "sala": "Sala 04",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88081216&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=vingadores-doutor-destino"
+       },
+       {
+        "hora": "20:15",
+        "sala": "Sala 02",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88081163&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=vingadores-doutor-destino"
+       },
+       {
+        "hora": "20:40",
+        "sala": "Sala 03",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88081226&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=vingadores-doutor-destino"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "friburgoShopping": {
+   "nome": "Cine Show · Friburgo Shopping",
+   "url": "https://cineshow.com.br/friburgo-shopping/programacao",
+   "dias": {
     "2026-12-30": [
      {
       "titulo": "Duna - Parte Três",

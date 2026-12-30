@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-30T06:11+00:00",
+ "atualizado": "2026-12-30T14:13+00:00",
  "cinemas": {
   "cadima": {
    "nome": "Cine Show · Cadima Shopping",
@@ -778,10 +778,31 @@
         "link": "https://checkout.ingresso.com/?sessionId=88078195&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=angry-birds-3-o-filme"
        },
        {
+        "hora": "16:00",
+        "sala": "Sala 02",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88084292&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=angry-birds-3-o-filme"
+       },
+       {
         "hora": "18:10",
         "sala": "Sala 02",
         "audio": "DUB",
         "link": "https://checkout.ingresso.com/?sessionId=88078003&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=angry-birds-3-o-filme"
+       }
+      ]
+     },
+     {
+      "titulo": "Covarde",
+      "classificacao": "16",
+      "genero": "Drama",
+      "duracao": 128,
+      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/17772_medio.jpg",
+      "sessoes": [
+       {
+        "hora": "21:00",
+        "sala": "Sala 03",
+        "audio": "LEG",
+        "link": "https://checkout.ingresso.com/?sessionId=88078147&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=covarde"
        }
       ]
      },
@@ -864,10 +885,31 @@
         "link": "https://checkout.ingresso.com/?sessionId=88078198&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=angry-birds-3-o-filme"
        },
        {
+        "hora": "16:00",
+        "sala": "Sala 02",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88084291&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=angry-birds-3-o-filme"
+       },
+       {
         "hora": "18:10",
         "sala": "Sala 02",
         "audio": "DUB",
         "link": "https://checkout.ingresso.com/?sessionId=88077982&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=angry-birds-3-o-filme"
+       }
+      ]
+     },
+     {
+      "titulo": "Covarde",
+      "classificacao": "16",
+      "genero": "Drama",
+      "duracao": 128,
+      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/17772_medio.jpg",
+      "sessoes": [
+       {
+        "hora": "21:00",
+        "sala": "Sala 03",
+        "audio": "LEG",
+        "link": "https://checkout.ingresso.com/?sessionId=88078146&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=covarde"
        }
       ]
      },
@@ -950,10 +992,31 @@
         "link": "https://checkout.ingresso.com/?sessionId=88078211&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=angry-birds-3-o-filme"
        },
        {
+        "hora": "16:00",
+        "sala": "Sala 02",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88084293&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=angry-birds-3-o-filme"
+       },
+       {
         "hora": "18:10",
         "sala": "Sala 02",
         "audio": "DUB",
         "link": "https://checkout.ingresso.com/?sessionId=88078165&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=angry-birds-3-o-filme"
+       }
+      ]
+     },
+     {
+      "titulo": "Covarde",
+      "classificacao": "16",
+      "genero": "Drama",
+      "duracao": 128,
+      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/17772_medio.jpg",
+      "sessoes": [
+       {
+        "hora": "21:00",
+        "sala": "Sala 03",
+        "audio": "LEG",
+        "link": "https://checkout.ingresso.com/?sessionId=88078145&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=covarde"
        }
       ]
      },
@@ -1036,10 +1099,31 @@
         "link": "https://checkout.ingresso.com/?sessionId=88077980&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=angry-birds-3-o-filme"
        },
        {
+        "hora": "16:00",
+        "sala": "Sala 02",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88084272&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=angry-birds-3-o-filme"
+       },
+       {
         "hora": "18:10",
         "sala": "Sala 02",
         "audio": "DUB",
         "link": "https://checkout.ingresso.com/?sessionId=88078002&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=angry-birds-3-o-filme"
+       }
+      ]
+     },
+     {
+      "titulo": "Covarde",
+      "classificacao": "16",
+      "genero": "Drama",
+      "duracao": 128,
+      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/17772_medio.jpg",
+      "sessoes": [
+       {
+        "hora": "21:00",
+        "sala": "Sala 03",
+        "audio": "LEG",
+        "link": "https://checkout.ingresso.com/?sessionId=88077989&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=covarde"
        }
       ]
      },
@@ -1122,10 +1206,31 @@
         "link": "https://checkout.ingresso.com/?sessionId=88078137&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=angry-birds-3-o-filme"
        },
        {
+        "hora": "16:00",
+        "sala": "Sala 02",
+        "audio": "DUB",
+        "link": "https://checkout.ingresso.com/?sessionId=88084294&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=angry-birds-3-o-filme"
+       },
+       {
         "hora": "18:10",
         "sala": "Sala 02",
         "audio": "DUB",
         "link": "https://checkout.ingresso.com/?sessionId=88077995&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=angry-birds-3-o-filme"
+       }
+      ]
+     },
+     {
+      "titulo": "Covarde",
+      "classificacao": "16",
+      "genero": "Drama",
+      "duracao": 128,
+      "poster": "https://static3.moviehub.com.br/fotos/filmes/poster/17772_medio.jpg",
+      "sessoes": [
+       {
+        "hora": "21:00",
+        "sala": "Sala 03",
+        "audio": "LEG",
+        "link": "https://checkout.ingresso.com/?sessionId=88078001&partnership=cineshow&ing_source=api&ing_medium=link-checkout&ing_campaign=cineshow&ing_content=covarde"
        }
       ]
      },
